@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شحن جواهر - واجهة تجريبية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>شحن جواهر فري فاير</h1>
+    <p class="note">واجهة عرض وتجربة — الشحن يتم عبر ID اللاعب فقط دون طلب بيانات دخول.</p>
+    <p class="form-hint">أدخل معلوماتك هنا (ID اللاعب والباقة ومعلومات الحساب كلمة السر ورقم الهاتف او الايميل فقط)</p>
+
+    <label for="playerId">معرّف اللاعب (ID)</label>
+    <input id="playerId" type="text" placeholder="مثال: 123456789" />
+
+    <label for="pack">اختر الباقة</label>
+    <select id="pack">
+      <option value="100 جوهرة">100 جوهرة</option>
+      <option value="310 جوهرة">310 جوهرة</option>
+      <option value="520 جوهرة">520 جوهرة</option>
+    </select>
+
+    <button id="orderBtn" type="button">إرسال طلب عبر تيليجرام</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
