@@ -1,0 +1,14 @@
+const btn = document.getElementById("orderBtn");
+
+btn.addEventListener("click", () => {
+  const id = document.getElementById("playerId").value.trim();
+  const pack = document.getElementById("pack").value;
+
+  if (!id) {
+    alert("اكتب ID اللاعب أولاً");
+    return;
+  }
+
+  const text = encodeURIComponent(`طلب شحن: ${pack} | ID: ${id}`);
+  window.open(`https://t.me/your_username?text=${text}`, "_blank");
+});
